@@ -22,3 +22,7 @@ Para regenerar el icono: `swift tools/make_icon.swift && iconutil -c icns AppIco
 ## Requisitos
 
 - macOS 14 Sonoma o posterior (Apple Silicon)
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
